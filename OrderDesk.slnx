@@ -1,0 +1,8 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/OrderDesk.Mcp/OrderDesk.Mcp.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/OrderDesk.Mcp.Tests/OrderDesk.Mcp.Tests.csproj" />
+  </Folder>
+</Solution>
